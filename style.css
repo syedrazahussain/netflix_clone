@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    color: white;
+    
+}
+html {
+    background-color: black;
+}
+.container {
+    height: 700px;
+    
+    background-image:  url("netflix-background.jpg");
+    background-size: auto;
+    
+    
+    background-blend-mode: darken;
+    background-color: rgba(12,12,12,0.7);
+}
+.nav {
+    /* border: 2px solid red; */
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.logo {
+    margin-top: 0px;
+    margin-left: 150px;
+    margin-right: 100px;
+    padding-bottom: 30px;
+    
+}
+
+.fa-solid {
+    color: white;
+    background-color: black;
+    font-size: 0.85rem;
+}
+.fa-sharp {
+    color: white;
+    background-color: black;
+    /* margin-top: 30px; */
+    
+    
+}
+.language {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 10px 10px 10px 10px;
+    font-size: 14px;
+}
+.select-div {
+    border: 0.1px solid rgb(124, 119, 119);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 120px;
+    background-color: rgba(12,12,12,0.4);
+    margin-top: 10px;
+    border-radius: 5px;
+    
+}
+button {
+    background-color: transparent;
+    color: white;
+    font-size: 15px;
+    border: none;
+    font-weight: bold;
+    
+}
+.sigin-btn button {
+    height: 30px;
+    width:80px;
+    /* border: 2px solid pink; */
+    margin-top: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 2px;
+    margin-left: 20px;
+    
+}
+.two-btn {
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    margin-top: 10px;
+    margin-left: 600px;
+    margin-right: 100px;
+    /* border: 2px solid red; */
+    
+}
+
+
+/* --------------------content----------------------------- */
+
+.content {
+    /* border: 2px solid black; */
+    height: 100xpx;
+    padding: 150px 200px 900px 200px;
+    margin-bottom: 500px;
+
+    
+
+    
+}
+.content h1 {
+    color: white;
+    font-size: 48px;
+    padding: 10px;
+
+}
+.content h3 {
+    color: white;
+    font-size: 24px;
+    font-weight:100px;
+    text-align: center;
+    padding: 10px;
+    padding-bottom: 20px;
+}
+.content p {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
+.email-btn {
+    text-align: center;
+    margin-top: 10px;
+}
+.input {
+    height: 25px;
+    width: 350px;
+    background-color: rgba(12,12,12,0.4);
+    border: 0.1px solid rgb(124, 119, 119);
+    padding: 10px 10px 10px 10px;
+    font-size: 16px;
+    font-weight: bolder;
+    
+    
+}
+.get-btn{
+    height: 45px;
+    width:170px;
+    /* border: 2px solid pink; */
+    margin-top: 10px;
+    text-align: center;
+    background-color: red;
+    border-radius: 2px;
+    /* margin-left: 20px; */
+    font-size: 20px;
+}
+    
+
+.row {
+    height: 500px;
+    border-top: 7px solid rgb(88, 88, 86);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+.row-img {
+    
+    background-size: cover;
+    height: 350px;
+    width: 520px;
+}
+.row-content h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.row-content p {
+    font-size: 24px;
+}
+.video {
+    position: absolute;
+    width: 381px;
+    margin-left: 70px;
+    margin-top: 80px;
+    z-index: -1;
+}
+.video1 {
+    position: absolute;
+    width: 320px;
+    margin-left: 90px;
+    margin-top: 40px;
+    z-index: -1;
+}
+.faq {
+    margin-top: 80px;
+    
+    
+}
+.question {
+ 
+    margin-left: 120px;
+    
+}
+.q1 {
+    background-color: rgb(44, 41, 41);
+    height: 50px;
+    padding: 20px 10px 10px 20px;
+    width: 80%;
+    margin-bottom: 10px;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.faq h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.fa-slid {
+    font-size: 70px;
+    font-weight: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mail {
+    margin-top: 50px;
+}
+.text {
+    font-size: 20px;
+    text-align: center;
+}
+
+
+/* -----------------footer------------------ */
+
+.footer {
+    height: 320px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer-content a {
+    
+    display: block;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    text-decoration: underline;
+    color: rgb(180, 166, 166);
+    font-size: 0.85rem;
+}
+
